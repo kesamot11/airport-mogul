@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/buildings/taxiway.gd" id="1"]
+
+[node name="Taxiway" type="Node3D"]
+script = ExtResource("1")
+def_id = "taxiway"
+footprint = Vector2i(1, 1)

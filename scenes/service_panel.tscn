@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/service_panel.gd" id="1"]
+
+[node name="ServicePanel" type="PanelContainer"]
+custom_minimum_size = Vector2(360, 240)
+script = ExtResource("1")
+
+[node name="V" type="VBoxContainer" parent="."]
+
+[node name="Title" type="Label" parent="V"]
+text = "Service Plane"
+theme_override_font_sizes/font_size = 18
+
+[node name="Refuel" type="HBoxContainer" parent="V"]
+
+[node name="Label" type="Label" parent="V/Refuel"]
+custom_minimum_size = Vector2(70, 0)
+text = "Refuel"
+
+[node name="Bar" type="ProgressBar" parent="V/Refuel"]
+custom_minimum_size = Vector2(160, 0)
+
+[node name="Btn" type="Button" parent="V/Refuel"]
+text = "Start"
+
+[node name="Clean" type="HBoxContainer" parent="V"]
+
+[node name="Label" type="Label" parent="V/Clean"]
+custom_minimum_size = Vector2(70, 0)
+text = "Clean"
+
+[node name="Bar" type="ProgressBar" parent="V/Clean"]
+custom_minimum_size = Vector2(160, 0)
+
+[node name="Btn" type="Button" parent="V/Clean"]
+text = "Start"
+
+[node name="Board" type="HBoxContainer" parent="V"]
+
+[node name="Label" type="Label" parent="V/Board"]
+custom_minimum_size = Vector2(70, 0)
+text = "Board"
+
+[node name="Bar" type="ProgressBar" parent="V/Board"]
+custom_minimum_size = Vector2(160, 0)
+
+[node name="Btn" type="Button" parent="V/Board"]
+text = "Start"
+
+[node name="Close" type="Button" parent="V"]
+text = "Close"
